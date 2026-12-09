@@ -1,0 +1,1805 @@
+{
+  "topics": [
+    {
+      "id": 1,
+      "name": "Basics, Math & Complexity",
+      "week": "Week 1"
+    },
+    {
+      "id": 2,
+      "name": "Arrays",
+      "week": "Week 1-2"
+    },
+    {
+      "id": 3,
+      "name": "Strings",
+      "week": "Week 2"
+    },
+    {
+      "id": 4,
+      "name": "Hashing",
+      "week": "Week 3"
+    },
+    {
+      "id": 5,
+      "name": "Two Pointers & Sliding Window",
+      "week": "Week 3"
+    },
+    {
+      "id": 6,
+      "name": "Sorting & Binary Search",
+      "week": "Week 4"
+    },
+    {
+      "id": 7,
+      "name": "Recursion & Backtracking",
+      "week": "Week 5"
+    },
+    {
+      "id": 8,
+      "name": "Linked List",
+      "week": "Week 5-6"
+    },
+    {
+      "id": 9,
+      "name": "Stack & Queue",
+      "week": "Week 6"
+    },
+    {
+      "id": 10,
+      "name": "Binary Trees",
+      "week": "Week 7"
+    },
+    {
+      "id": 11,
+      "name": "Binary Search Trees",
+      "week": "Week 7"
+    },
+    {
+      "id": 12,
+      "name": "Heaps / Priority Queue",
+      "week": "Week 8"
+    },
+    {
+      "id": 13,
+      "name": "Greedy",
+      "week": "Week 8"
+    },
+    {
+      "id": 14,
+      "name": "Graphs",
+      "week": "Week 9-10"
+    },
+    {
+      "id": 15,
+      "name": "Dynamic Programming",
+      "week": "Week 10-11"
+    },
+    {
+      "id": 16,
+      "name": "Tries & Bit Manipulation",
+      "week": "Week 12"
+    }
+  ],
+  "problems": [
+    {
+      "id": 1,
+      "name": "Fizz Buzz",
+      "pattern": "Loops",
+      "level": "Easy",
+      "star": false,
+      "topic": 1,
+      "url": "https://leetcode.com/problems/fizz-buzz/"
+    },
+    {
+      "id": 2,
+      "name": "Reverse Integer",
+      "pattern": "Digit math",
+      "level": "Medium",
+      "star": false,
+      "topic": 1,
+      "url": "https://leetcode.com/problems/reverse-integer/"
+    },
+    {
+      "id": 3,
+      "name": "Palindrome Number",
+      "pattern": "Digit math",
+      "level": "Easy",
+      "star": true,
+      "topic": 1,
+      "url": "https://leetcode.com/problems/palindrome-number/"
+    },
+    {
+      "id": 4,
+      "name": "Count Primes",
+      "pattern": "Sieve",
+      "level": "Medium",
+      "star": true,
+      "topic": 1,
+      "url": "https://leetcode.com/problems/count-primes/"
+    },
+    {
+      "id": 5,
+      "name": "Pow(x, n)",
+      "pattern": "Fast power",
+      "level": "Medium",
+      "star": true,
+      "topic": 1,
+      "url": "https://leetcode.com/problems/powx-n/"
+    },
+    {
+      "id": 6,
+      "name": "Sqrt(x)",
+      "pattern": "Math / BS",
+      "level": "Easy",
+      "star": false,
+      "topic": 1,
+      "url": "https://leetcode.com/problems/sqrtx/"
+    },
+    {
+      "id": 7,
+      "name": "Excel Sheet Column Number",
+      "pattern": "Base conversion",
+      "level": "Easy",
+      "star": false,
+      "topic": 1,
+      "url": "https://leetcode.com/problems/excel-sheet-column-number/"
+    },
+    {
+      "id": 8,
+      "name": "Happy Number",
+      "pattern": "Cycle detection",
+      "level": "Easy",
+      "star": false,
+      "topic": 1,
+      "url": "https://leetcode.com/problems/happy-number/"
+    },
+    {
+      "id": 9,
+      "name": "Add Binary",
+      "pattern": "Carry simulation",
+      "level": "Easy",
+      "star": false,
+      "topic": 1,
+      "url": "https://leetcode.com/problems/add-binary/"
+    },
+    {
+      "id": 10,
+      "name": "Factorial Trailing Zeroes",
+      "pattern": "Math",
+      "level": "Medium",
+      "star": false,
+      "topic": 1,
+      "url": "https://leetcode.com/problems/factorial-trailing-zeroes/"
+    },
+    {
+      "id": 11,
+      "name": "Two Sum",
+      "pattern": "Hash map",
+      "level": "Easy",
+      "star": true,
+      "topic": 2,
+      "url": "https://leetcode.com/problems/two-sum/"
+    },
+    {
+      "id": 12,
+      "name": "Best Time to Buy and Sell Stock",
+      "pattern": "Running min",
+      "level": "Easy",
+      "star": true,
+      "topic": 2,
+      "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/"
+    },
+    {
+      "id": 13,
+      "name": "Move Zeroes",
+      "pattern": "In-place",
+      "level": "Easy",
+      "star": false,
+      "topic": 2,
+      "url": "https://leetcode.com/problems/move-zeroes/"
+    },
+    {
+      "id": 14,
+      "name": "Remove Duplicates from Sorted Array",
+      "pattern": "In-place",
+      "level": "Easy",
+      "star": false,
+      "topic": 2,
+      "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/"
+    },
+    {
+      "id": 15,
+      "name": "Rotate Array",
+      "pattern": "Reversal trick",
+      "level": "Medium",
+      "star": true,
+      "topic": 2,
+      "url": "https://leetcode.com/problems/rotate-array/"
+    },
+    {
+      "id": 16,
+      "name": "Maximum Subarray",
+      "pattern": "Kadane",
+      "level": "Medium",
+      "star": true,
+      "topic": 2,
+      "url": "https://leetcode.com/problems/maximum-subarray/"
+    },
+    {
+      "id": 17,
+      "name": "Product of Array Except Self",
+      "pattern": "Prefix / suffix",
+      "level": "Medium",
+      "star": true,
+      "topic": 2,
+      "url": "https://leetcode.com/problems/product-of-array-except-self/"
+    },
+    {
+      "id": 18,
+      "name": "Sort Colors",
+      "pattern": "Dutch flag",
+      "level": "Medium",
+      "star": true,
+      "topic": 2,
+      "url": "https://leetcode.com/problems/sort-colors/"
+    },
+    {
+      "id": 19,
+      "name": "Majority Element",
+      "pattern": "Boyer-Moore",
+      "level": "Easy",
+      "star": false,
+      "topic": 2,
+      "url": "https://leetcode.com/problems/majority-element/"
+    },
+    {
+      "id": 20,
+      "name": "Next Permutation",
+      "pattern": "Observation",
+      "level": "Medium",
+      "star": true,
+      "topic": 2,
+      "url": "https://leetcode.com/problems/next-permutation/"
+    },
+    {
+      "id": 21,
+      "name": "Merge Intervals",
+      "pattern": "Sort + sweep",
+      "level": "Medium",
+      "star": true,
+      "topic": 2,
+      "url": "https://leetcode.com/problems/merge-intervals/"
+    },
+    {
+      "id": 22,
+      "name": "Subarray Sum Equals K",
+      "pattern": "Prefix sum + hash",
+      "level": "Medium",
+      "star": true,
+      "topic": 2,
+      "url": "https://leetcode.com/problems/subarray-sum-equals-k/"
+    },
+    {
+      "id": 23,
+      "name": "Set Matrix Zeroes",
+      "pattern": "Matrix",
+      "level": "Medium",
+      "star": false,
+      "topic": 2,
+      "url": "https://leetcode.com/problems/set-matrix-zeroes/"
+    },
+    {
+      "id": 24,
+      "name": "Spiral Matrix",
+      "pattern": "Matrix",
+      "level": "Medium",
+      "star": true,
+      "topic": 2,
+      "url": "https://leetcode.com/problems/spiral-matrix/"
+    },
+    {
+      "id": 25,
+      "name": "Rotate Image",
+      "pattern": "Matrix",
+      "level": "Medium",
+      "star": false,
+      "topic": 2,
+      "url": "https://leetcode.com/problems/rotate-image/"
+    },
+    {
+      "id": 26,
+      "name": "First Missing Positive",
+      "pattern": "Cyclic sort",
+      "level": "Hard",
+      "star": false,
+      "topic": 2,
+      "url": "https://leetcode.com/problems/first-missing-positive/"
+    },
+    {
+      "id": 27,
+      "name": "Valid Palindrome",
+      "pattern": "Two pointers",
+      "level": "Easy",
+      "star": true,
+      "topic": 3,
+      "url": "https://leetcode.com/problems/valid-palindrome/"
+    },
+    {
+      "id": 28,
+      "name": "Valid Anagram",
+      "pattern": "Counting",
+      "level": "Easy",
+      "star": true,
+      "topic": 3,
+      "url": "https://leetcode.com/problems/valid-anagram/"
+    },
+    {
+      "id": 29,
+      "name": "Reverse Words in a String",
+      "pattern": "Parsing",
+      "level": "Medium",
+      "star": true,
+      "topic": 3,
+      "url": "https://leetcode.com/problems/reverse-words-in-a-string/"
+    },
+    {
+      "id": 30,
+      "name": "Longest Common Prefix",
+      "pattern": "Scan",
+      "level": "Easy",
+      "star": false,
+      "topic": 3,
+      "url": "https://leetcode.com/problems/longest-common-prefix/"
+    },
+    {
+      "id": 31,
+      "name": "String to Integer (atoi)",
+      "pattern": "Parsing",
+      "level": "Medium",
+      "star": false,
+      "topic": 3,
+      "url": "https://leetcode.com/problems/string-to-integer-atoi/"
+    },
+    {
+      "id": 32,
+      "name": "Roman to Integer",
+      "pattern": "Mapping",
+      "level": "Easy",
+      "star": false,
+      "topic": 3,
+      "url": "https://leetcode.com/problems/roman-to-integer/"
+    },
+    {
+      "id": 33,
+      "name": "Group Anagrams",
+      "pattern": "Hash key",
+      "level": "Medium",
+      "star": true,
+      "topic": 3,
+      "url": "https://leetcode.com/problems/group-anagrams/"
+    },
+    {
+      "id": 34,
+      "name": "Longest Palindromic Substring",
+      "pattern": "Expand centre",
+      "level": "Medium",
+      "star": true,
+      "topic": 3,
+      "url": "https://leetcode.com/problems/longest-palindromic-substring/"
+    },
+    {
+      "id": 35,
+      "name": "Find the Index of the First Occurrence in a String",
+      "pattern": "KMP / scan",
+      "level": "Easy",
+      "star": false,
+      "topic": 3,
+      "url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/"
+    },
+    {
+      "id": 36,
+      "name": "Repeated String Match",
+      "pattern": "String search",
+      "level": "Medium",
+      "star": false,
+      "topic": 3,
+      "url": "https://leetcode.com/problems/repeated-string-match/"
+    },
+    {
+      "id": 37,
+      "name": "Count and Say",
+      "pattern": "Simulation",
+      "level": "Medium",
+      "star": false,
+      "topic": 3,
+      "url": "https://leetcode.com/problems/count-and-say/"
+    },
+    {
+      "id": 38,
+      "name": "Contains Duplicate",
+      "pattern": "HashSet",
+      "level": "Easy",
+      "star": false,
+      "topic": 4,
+      "url": "https://leetcode.com/problems/contains-duplicate/"
+    },
+    {
+      "id": 39,
+      "name": "Isomorphic Strings",
+      "pattern": "Two maps",
+      "level": "Easy",
+      "star": false,
+      "topic": 4,
+      "url": "https://leetcode.com/problems/isomorphic-strings/"
+    },
+    {
+      "id": 40,
+      "name": "Longest Consecutive Sequence",
+      "pattern": "HashSet",
+      "level": "Medium",
+      "star": true,
+      "topic": 4,
+      "url": "https://leetcode.com/problems/longest-consecutive-sequence/"
+    },
+    {
+      "id": 41,
+      "name": "Top K Frequent Elements",
+      "pattern": "Bucket / heap",
+      "level": "Medium",
+      "star": true,
+      "topic": 4,
+      "url": "https://leetcode.com/problems/top-k-frequent-elements/"
+    },
+    {
+      "id": 42,
+      "name": "Intersection of Two Arrays II",
+      "pattern": "Counting",
+      "level": "Easy",
+      "star": false,
+      "topic": 4,
+      "url": "https://leetcode.com/problems/intersection-of-two-arrays-ii/"
+    },
+    {
+      "id": 43,
+      "name": "Valid Sudoku",
+      "pattern": "Sets",
+      "level": "Medium",
+      "star": false,
+      "topic": 4,
+      "url": "https://leetcode.com/problems/valid-sudoku/"
+    },
+    {
+      "id": 44,
+      "name": "Subarray Sums Divisible by K",
+      "pattern": "Prefix mod",
+      "level": "Medium",
+      "star": false,
+      "topic": 4,
+      "url": "https://leetcode.com/problems/subarray-sums-divisible-by-k/"
+    },
+    {
+      "id": 45,
+      "name": "4Sum II",
+      "pattern": "Meet in middle",
+      "level": "Medium",
+      "star": false,
+      "topic": 4,
+      "url": "https://leetcode.com/problems/4sum-ii/"
+    },
+    {
+      "id": 46,
+      "name": "Two Sum II - Input Array Is Sorted",
+      "pattern": "Two pointers",
+      "level": "Medium",
+      "star": false,
+      "topic": 5,
+      "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/"
+    },
+    {
+      "id": 47,
+      "name": "3Sum",
+      "pattern": "Sort + two pointers",
+      "level": "Medium",
+      "star": true,
+      "topic": 5,
+      "url": "https://leetcode.com/problems/3sum/"
+    },
+    {
+      "id": 48,
+      "name": "Container With Most Water",
+      "pattern": "Two pointers",
+      "level": "Medium",
+      "star": true,
+      "topic": 5,
+      "url": "https://leetcode.com/problems/container-with-most-water/"
+    },
+    {
+      "id": 49,
+      "name": "Trapping Rain Water",
+      "pattern": "Two pointers",
+      "level": "Hard",
+      "star": true,
+      "topic": 5,
+      "url": "https://leetcode.com/problems/trapping-rain-water/"
+    },
+    {
+      "id": 50,
+      "name": "Longest Substring Without Repeating Characters",
+      "pattern": "Variable window",
+      "level": "Medium",
+      "star": true,
+      "topic": 5,
+      "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+    },
+    {
+      "id": 51,
+      "name": "Maximum Average Subarray I",
+      "pattern": "Fixed window",
+      "level": "Easy",
+      "star": false,
+      "topic": 5,
+      "url": "https://leetcode.com/problems/maximum-average-subarray-i/"
+    },
+    {
+      "id": 52,
+      "name": "Longest Repeating Character Replacement",
+      "pattern": "Variable window",
+      "level": "Medium",
+      "star": true,
+      "topic": 5,
+      "url": "https://leetcode.com/problems/longest-repeating-character-replacement/"
+    },
+    {
+      "id": 53,
+      "name": "Permutation in String",
+      "pattern": "Fixed window",
+      "level": "Medium",
+      "star": false,
+      "topic": 5,
+      "url": "https://leetcode.com/problems/permutation-in-string/"
+    },
+    {
+      "id": 54,
+      "name": "Minimum Size Subarray Sum",
+      "pattern": "Variable window",
+      "level": "Medium",
+      "star": false,
+      "topic": 5,
+      "url": "https://leetcode.com/problems/minimum-size-subarray-sum/"
+    },
+    {
+      "id": 55,
+      "name": "Fruit Into Baskets",
+      "pattern": "At most K",
+      "level": "Medium",
+      "star": false,
+      "topic": 5,
+      "url": "https://leetcode.com/problems/fruit-into-baskets/"
+    },
+    {
+      "id": 56,
+      "name": "Minimum Window Substring",
+      "pattern": "Variable window",
+      "level": "Hard",
+      "star": true,
+      "topic": 5,
+      "url": "https://leetcode.com/problems/minimum-window-substring/"
+    },
+    {
+      "id": 57,
+      "name": "Sliding Window Maximum",
+      "pattern": "Monotonic deque",
+      "level": "Hard",
+      "star": false,
+      "topic": 5,
+      "url": "https://leetcode.com/problems/sliding-window-maximum/"
+    },
+    {
+      "id": 58,
+      "name": "Merge Sorted Array",
+      "pattern": "Merge step",
+      "level": "Easy",
+      "star": true,
+      "topic": 6,
+      "url": "https://leetcode.com/problems/merge-sorted-array/"
+    },
+    {
+      "id": 59,
+      "name": "Sort an Array",
+      "pattern": "Merge / quick sort",
+      "level": "Medium",
+      "star": true,
+      "topic": 6,
+      "url": "https://leetcode.com/problems/sort-an-array/"
+    },
+    {
+      "id": 60,
+      "name": "Binary Search",
+      "pattern": "Template",
+      "level": "Easy",
+      "star": true,
+      "topic": 6,
+      "url": "https://leetcode.com/problems/binary-search/"
+    },
+    {
+      "id": 61,
+      "name": "Search Insert Position",
+      "pattern": "Lower bound",
+      "level": "Easy",
+      "star": false,
+      "topic": 6,
+      "url": "https://leetcode.com/problems/search-insert-position/"
+    },
+    {
+      "id": 62,
+      "name": "Find First and Last Position of Element in Sorted Array",
+      "pattern": "Bounds",
+      "level": "Medium",
+      "star": true,
+      "topic": 6,
+      "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/"
+    },
+    {
+      "id": 63,
+      "name": "Search in Rotated Sorted Array",
+      "pattern": "Rotated BS",
+      "level": "Medium",
+      "star": true,
+      "topic": 6,
+      "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/"
+    },
+    {
+      "id": 64,
+      "name": "Find Minimum in Rotated Sorted Array",
+      "pattern": "Rotated BS",
+      "level": "Medium",
+      "star": false,
+      "topic": 6,
+      "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/"
+    },
+    {
+      "id": 65,
+      "name": "Find Peak Element",
+      "pattern": "BS on slope",
+      "level": "Medium",
+      "star": false,
+      "topic": 6,
+      "url": "https://leetcode.com/problems/find-peak-element/"
+    },
+    {
+      "id": 66,
+      "name": "Search a 2D Matrix",
+      "pattern": "2D as 1D",
+      "level": "Medium",
+      "star": false,
+      "topic": 6,
+      "url": "https://leetcode.com/problems/search-a-2d-matrix/"
+    },
+    {
+      "id": 67,
+      "name": "Koko Eating Bananas",
+      "pattern": "BS on answer",
+      "level": "Medium",
+      "star": true,
+      "topic": 6,
+      "url": "https://leetcode.com/problems/koko-eating-bananas/"
+    },
+    {
+      "id": 68,
+      "name": "Capacity To Ship Packages Within D Days",
+      "pattern": "BS on answer",
+      "level": "Medium",
+      "star": true,
+      "topic": 6,
+      "url": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/"
+    },
+    {
+      "id": 69,
+      "name": "Kth Largest Element in an Array",
+      "pattern": "Quickselect",
+      "level": "Medium",
+      "star": false,
+      "topic": 6,
+      "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/"
+    },
+    {
+      "id": 70,
+      "name": "Median of Two Sorted Arrays",
+      "pattern": "Partition BS",
+      "level": "Hard",
+      "star": false,
+      "topic": 6,
+      "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/"
+    },
+    {
+      "id": 71,
+      "name": "Subsets",
+      "pattern": "Pick / not pick",
+      "level": "Medium",
+      "star": true,
+      "topic": 7,
+      "url": "https://leetcode.com/problems/subsets/"
+    },
+    {
+      "id": 72,
+      "name": "Subsets II",
+      "pattern": "Skip duplicates",
+      "level": "Medium",
+      "star": false,
+      "topic": 7,
+      "url": "https://leetcode.com/problems/subsets-ii/"
+    },
+    {
+      "id": 73,
+      "name": "Permutations",
+      "pattern": "Swap / used[]",
+      "level": "Medium",
+      "star": true,
+      "topic": 7,
+      "url": "https://leetcode.com/problems/permutations/"
+    },
+    {
+      "id": 74,
+      "name": "Combination Sum",
+      "pattern": "Unbounded choice",
+      "level": "Medium",
+      "star": true,
+      "topic": 7,
+      "url": "https://leetcode.com/problems/combination-sum/"
+    },
+    {
+      "id": 75,
+      "name": "Combination Sum II",
+      "pattern": "Skip duplicates",
+      "level": "Medium",
+      "star": false,
+      "topic": 7,
+      "url": "https://leetcode.com/problems/combination-sum-ii/"
+    },
+    {
+      "id": 76,
+      "name": "Letter Combinations of a Phone Number",
+      "pattern": "Choices per digit",
+      "level": "Medium",
+      "star": false,
+      "topic": 7,
+      "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/"
+    },
+    {
+      "id": 77,
+      "name": "Generate Parentheses",
+      "pattern": "Constraint pruning",
+      "level": "Medium",
+      "star": true,
+      "topic": 7,
+      "url": "https://leetcode.com/problems/generate-parentheses/"
+    },
+    {
+      "id": 78,
+      "name": "Palindrome Partitioning",
+      "pattern": "Partition",
+      "level": "Medium",
+      "star": false,
+      "topic": 7,
+      "url": "https://leetcode.com/problems/palindrome-partitioning/"
+    },
+    {
+      "id": 79,
+      "name": "Word Search",
+      "pattern": "Grid DFS",
+      "level": "Medium",
+      "star": true,
+      "topic": 7,
+      "url": "https://leetcode.com/problems/word-search/"
+    },
+    {
+      "id": 80,
+      "name": "N-Queens",
+      "pattern": "Constraint pruning",
+      "level": "Hard",
+      "star": true,
+      "topic": 7,
+      "url": "https://leetcode.com/problems/n-queens/"
+    },
+    {
+      "id": 81,
+      "name": "Sudoku Solver",
+      "pattern": "Constraint pruning",
+      "level": "Hard",
+      "star": false,
+      "topic": 7,
+      "url": "https://leetcode.com/problems/sudoku-solver/"
+    },
+    {
+      "id": 82,
+      "name": "Reverse Linked List",
+      "pattern": "Pointer flip",
+      "level": "Easy",
+      "star": true,
+      "topic": 8,
+      "url": "https://leetcode.com/problems/reverse-linked-list/"
+    },
+    {
+      "id": 83,
+      "name": "Middle of the Linked List",
+      "pattern": "Slow / fast",
+      "level": "Easy",
+      "star": true,
+      "topic": 8,
+      "url": "https://leetcode.com/problems/middle-of-the-linked-list/"
+    },
+    {
+      "id": 84,
+      "name": "Merge Two Sorted Lists",
+      "pattern": "Dummy node",
+      "level": "Easy",
+      "star": true,
+      "topic": 8,
+      "url": "https://leetcode.com/problems/merge-two-sorted-lists/"
+    },
+    {
+      "id": 85,
+      "name": "Linked List Cycle",
+      "pattern": "Floyd",
+      "level": "Easy",
+      "star": true,
+      "topic": 8,
+      "url": "https://leetcode.com/problems/linked-list-cycle/"
+    },
+    {
+      "id": 86,
+      "name": "Linked List Cycle II",
+      "pattern": "Floyd",
+      "level": "Medium",
+      "star": false,
+      "topic": 8,
+      "url": "https://leetcode.com/problems/linked-list-cycle-ii/"
+    },
+    {
+      "id": 87,
+      "name": "Remove Nth Node From End of List",
+      "pattern": "Gap pointers",
+      "level": "Medium",
+      "star": true,
+      "topic": 8,
+      "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
+    },
+    {
+      "id": 88,
+      "name": "Palindrome Linked List",
+      "pattern": "Reverse half",
+      "level": "Easy",
+      "star": false,
+      "topic": 8,
+      "url": "https://leetcode.com/problems/palindrome-linked-list/"
+    },
+    {
+      "id": 89,
+      "name": "Intersection of Two Linked Lists",
+      "pattern": "Switch heads",
+      "level": "Easy",
+      "star": false,
+      "topic": 8,
+      "url": "https://leetcode.com/problems/intersection-of-two-linked-lists/"
+    },
+    {
+      "id": 90,
+      "name": "Add Two Numbers",
+      "pattern": "Carry",
+      "level": "Medium",
+      "star": true,
+      "topic": 8,
+      "url": "https://leetcode.com/problems/add-two-numbers/"
+    },
+    {
+      "id": 91,
+      "name": "Odd Even Linked List",
+      "pattern": "Re-linking",
+      "level": "Medium",
+      "star": false,
+      "topic": 8,
+      "url": "https://leetcode.com/problems/odd-even-linked-list/"
+    },
+    {
+      "id": 92,
+      "name": "Rotate List",
+      "pattern": "Re-linking",
+      "level": "Medium",
+      "star": false,
+      "topic": 8,
+      "url": "https://leetcode.com/problems/rotate-list/"
+    },
+    {
+      "id": 93,
+      "name": "Copy List with Random Pointer",
+      "pattern": "Interleave / map",
+      "level": "Medium",
+      "star": false,
+      "topic": 8,
+      "url": "https://leetcode.com/problems/copy-list-with-random-pointer/"
+    },
+    {
+      "id": 94,
+      "name": "LRU Cache",
+      "pattern": "DLL + hash map",
+      "level": "Medium",
+      "star": true,
+      "topic": 8,
+      "url": "https://leetcode.com/problems/lru-cache/"
+    },
+    {
+      "id": 95,
+      "name": "Reverse Nodes in k-Group",
+      "pattern": "Pointer flip",
+      "level": "Hard",
+      "star": false,
+      "topic": 8,
+      "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/"
+    },
+    {
+      "id": 96,
+      "name": "Valid Parentheses",
+      "pattern": "Stack",
+      "level": "Easy",
+      "star": true,
+      "topic": 9,
+      "url": "https://leetcode.com/problems/valid-parentheses/"
+    },
+    {
+      "id": 97,
+      "name": "Implement Queue using Stacks",
+      "pattern": "Design",
+      "level": "Easy",
+      "star": false,
+      "topic": 9,
+      "url": "https://leetcode.com/problems/implement-queue-using-stacks/"
+    },
+    {
+      "id": 98,
+      "name": "Min Stack",
+      "pattern": "Design",
+      "level": "Medium",
+      "star": true,
+      "topic": 9,
+      "url": "https://leetcode.com/problems/min-stack/"
+    },
+    {
+      "id": 99,
+      "name": "Evaluate Reverse Polish Notation",
+      "pattern": "Stack",
+      "level": "Medium",
+      "star": false,
+      "topic": 9,
+      "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/"
+    },
+    {
+      "id": 100,
+      "name": "Next Greater Element I",
+      "pattern": "Monotonic stack",
+      "level": "Easy",
+      "star": true,
+      "topic": 9,
+      "url": "https://leetcode.com/problems/next-greater-element-i/"
+    },
+    {
+      "id": 101,
+      "name": "Daily Temperatures",
+      "pattern": "Monotonic stack",
+      "level": "Medium",
+      "star": true,
+      "topic": 9,
+      "url": "https://leetcode.com/problems/daily-temperatures/"
+    },
+    {
+      "id": 102,
+      "name": "Online Stock Span",
+      "pattern": "Monotonic stack",
+      "level": "Medium",
+      "star": false,
+      "topic": 9,
+      "url": "https://leetcode.com/problems/online-stock-span/"
+    },
+    {
+      "id": 103,
+      "name": "Asteroid Collision",
+      "pattern": "Stack simulation",
+      "level": "Medium",
+      "star": false,
+      "topic": 9,
+      "url": "https://leetcode.com/problems/asteroid-collision/"
+    },
+    {
+      "id": 104,
+      "name": "Remove K Digits",
+      "pattern": "Monotonic stack",
+      "level": "Medium",
+      "star": false,
+      "topic": 9,
+      "url": "https://leetcode.com/problems/remove-k-digits/"
+    },
+    {
+      "id": 105,
+      "name": "Decode String",
+      "pattern": "Two stacks",
+      "level": "Medium",
+      "star": false,
+      "topic": 9,
+      "url": "https://leetcode.com/problems/decode-string/"
+    },
+    {
+      "id": 106,
+      "name": "Largest Rectangle in Histogram",
+      "pattern": "Monotonic stack",
+      "level": "Hard",
+      "star": true,
+      "topic": 9,
+      "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/"
+    },
+    {
+      "id": 107,
+      "name": "Binary Tree Inorder Traversal",
+      "pattern": "DFS",
+      "level": "Easy",
+      "star": true,
+      "topic": 10,
+      "url": "https://leetcode.com/problems/binary-tree-inorder-traversal/"
+    },
+    {
+      "id": 108,
+      "name": "Binary Tree Level Order Traversal",
+      "pattern": "BFS",
+      "level": "Medium",
+      "star": true,
+      "topic": 10,
+      "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/"
+    },
+    {
+      "id": 109,
+      "name": "Maximum Depth of Binary Tree",
+      "pattern": "DFS",
+      "level": "Easy",
+      "star": true,
+      "topic": 10,
+      "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/"
+    },
+    {
+      "id": 110,
+      "name": "Same Tree",
+      "pattern": "DFS",
+      "level": "Easy",
+      "star": false,
+      "topic": 10,
+      "url": "https://leetcode.com/problems/same-tree/"
+    },
+    {
+      "id": 111,
+      "name": "Invert Binary Tree",
+      "pattern": "DFS",
+      "level": "Easy",
+      "star": false,
+      "topic": 10,
+      "url": "https://leetcode.com/problems/invert-binary-tree/"
+    },
+    {
+      "id": 112,
+      "name": "Symmetric Tree",
+      "pattern": "Mirror DFS",
+      "level": "Easy",
+      "star": false,
+      "topic": 10,
+      "url": "https://leetcode.com/problems/symmetric-tree/"
+    },
+    {
+      "id": 113,
+      "name": "Balanced Binary Tree",
+      "pattern": "Height DFS",
+      "level": "Easy",
+      "star": true,
+      "topic": 10,
+      "url": "https://leetcode.com/problems/balanced-binary-tree/"
+    },
+    {
+      "id": 114,
+      "name": "Diameter of Binary Tree",
+      "pattern": "Height DFS",
+      "level": "Easy",
+      "star": true,
+      "topic": 10,
+      "url": "https://leetcode.com/problems/diameter-of-binary-tree/"
+    },
+    {
+      "id": 115,
+      "name": "Binary Tree Right Side View",
+      "pattern": "BFS",
+      "level": "Medium",
+      "star": true,
+      "topic": 10,
+      "url": "https://leetcode.com/problems/binary-tree-right-side-view/"
+    },
+    {
+      "id": 116,
+      "name": "Binary Tree Zigzag Level Order Traversal",
+      "pattern": "BFS",
+      "level": "Medium",
+      "star": false,
+      "topic": 10,
+      "url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/"
+    },
+    {
+      "id": 117,
+      "name": "Path Sum II",
+      "pattern": "Backtracking DFS",
+      "level": "Medium",
+      "star": false,
+      "topic": 10,
+      "url": "https://leetcode.com/problems/path-sum-ii/"
+    },
+    {
+      "id": 118,
+      "name": "Lowest Common Ancestor of a Binary Tree",
+      "pattern": "DFS",
+      "level": "Medium",
+      "star": true,
+      "topic": 10,
+      "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/"
+    },
+    {
+      "id": 119,
+      "name": "Construct Binary Tree from Preorder and Inorder Traversal",
+      "pattern": "Divide & conquer",
+      "level": "Medium",
+      "star": false,
+      "topic": 10,
+      "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/"
+    },
+    {
+      "id": 120,
+      "name": "Binary Tree Maximum Path Sum",
+      "pattern": "Height DFS",
+      "level": "Hard",
+      "star": true,
+      "topic": 10,
+      "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/"
+    },
+    {
+      "id": 121,
+      "name": "Serialize and Deserialize Binary Tree",
+      "pattern": "Design",
+      "level": "Hard",
+      "star": false,
+      "topic": 10,
+      "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/"
+    },
+    {
+      "id": 122,
+      "name": "Search in a Binary Search Tree",
+      "pattern": "BST walk",
+      "level": "Easy",
+      "star": false,
+      "topic": 11,
+      "url": "https://leetcode.com/problems/search-in-a-binary-search-tree/"
+    },
+    {
+      "id": 123,
+      "name": "Insert into a Binary Search Tree",
+      "pattern": "BST walk",
+      "level": "Medium",
+      "star": false,
+      "topic": 11,
+      "url": "https://leetcode.com/problems/insert-into-a-binary-search-tree/"
+    },
+    {
+      "id": 124,
+      "name": "Delete Node in a BST",
+      "pattern": "BST surgery",
+      "level": "Medium",
+      "star": true,
+      "topic": 11,
+      "url": "https://leetcode.com/problems/delete-node-in-a-bst/"
+    },
+    {
+      "id": 125,
+      "name": "Validate Binary Search Tree",
+      "pattern": "Range DFS",
+      "level": "Medium",
+      "star": true,
+      "topic": 11,
+      "url": "https://leetcode.com/problems/validate-binary-search-tree/"
+    },
+    {
+      "id": 126,
+      "name": "Kth Smallest Element in a BST",
+      "pattern": "Inorder",
+      "level": "Medium",
+      "star": true,
+      "topic": 11,
+      "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/"
+    },
+    {
+      "id": 127,
+      "name": "Lowest Common Ancestor of a Binary Search Tree",
+      "pattern": "BST walk",
+      "level": "Medium",
+      "star": false,
+      "topic": 11,
+      "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/"
+    },
+    {
+      "id": 128,
+      "name": "Convert Sorted Array to Binary Search Tree",
+      "pattern": "Divide & conquer",
+      "level": "Easy",
+      "star": false,
+      "topic": 11,
+      "url": "https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/"
+    },
+    {
+      "id": 129,
+      "name": "Two Sum IV - Input is a BST",
+      "pattern": "Inorder + set",
+      "level": "Easy",
+      "star": false,
+      "topic": 11,
+      "url": "https://leetcode.com/problems/two-sum-iv-input-is-a-bst/"
+    },
+    {
+      "id": 130,
+      "name": "Last Stone Weight",
+      "pattern": "Max heap",
+      "level": "Easy",
+      "star": false,
+      "topic": 12,
+      "url": "https://leetcode.com/problems/last-stone-weight/"
+    },
+    {
+      "id": 131,
+      "name": "Kth Largest Element in a Stream",
+      "pattern": "Min heap size K",
+      "level": "Easy",
+      "star": true,
+      "topic": 12,
+      "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/"
+    },
+    {
+      "id": 132,
+      "name": "K Closest Points to Origin",
+      "pattern": "Heap size K",
+      "level": "Medium",
+      "star": true,
+      "topic": 12,
+      "url": "https://leetcode.com/problems/k-closest-points-to-origin/"
+    },
+    {
+      "id": 133,
+      "name": "Task Scheduler",
+      "pattern": "Greedy + heap",
+      "level": "Medium",
+      "star": false,
+      "topic": 12,
+      "url": "https://leetcode.com/problems/task-scheduler/"
+    },
+    {
+      "id": 134,
+      "name": "Merge k Sorted Lists",
+      "pattern": "K-way merge",
+      "level": "Hard",
+      "star": true,
+      "topic": 12,
+      "url": "https://leetcode.com/problems/merge-k-sorted-lists/"
+    },
+    {
+      "id": 135,
+      "name": "Find Median from Data Stream",
+      "pattern": "Two heaps",
+      "level": "Hard",
+      "star": true,
+      "topic": 12,
+      "url": "https://leetcode.com/problems/find-median-from-data-stream/"
+    },
+    {
+      "id": 136,
+      "name": "Assign Cookies",
+      "pattern": "Sort + match",
+      "level": "Easy",
+      "star": false,
+      "topic": 13,
+      "url": "https://leetcode.com/problems/assign-cookies/"
+    },
+    {
+      "id": 137,
+      "name": "Lemonade Change",
+      "pattern": "Simulation",
+      "level": "Easy",
+      "star": false,
+      "topic": 13,
+      "url": "https://leetcode.com/problems/lemonade-change/"
+    },
+    {
+      "id": 138,
+      "name": "Jump Game",
+      "pattern": "Reach tracking",
+      "level": "Medium",
+      "star": true,
+      "topic": 13,
+      "url": "https://leetcode.com/problems/jump-game/"
+    },
+    {
+      "id": 139,
+      "name": "Jump Game II",
+      "pattern": "BFS levels",
+      "level": "Medium",
+      "star": true,
+      "topic": 13,
+      "url": "https://leetcode.com/problems/jump-game-ii/"
+    },
+    {
+      "id": 140,
+      "name": "Gas Station",
+      "pattern": "Running sum",
+      "level": "Medium",
+      "star": true,
+      "topic": 13,
+      "url": "https://leetcode.com/problems/gas-station/"
+    },
+    {
+      "id": 141,
+      "name": "Non-overlapping Intervals",
+      "pattern": "Sort by end",
+      "level": "Medium",
+      "star": true,
+      "topic": 13,
+      "url": "https://leetcode.com/problems/non-overlapping-intervals/"
+    },
+    {
+      "id": 142,
+      "name": "Minimum Number of Arrows to Burst Balloons",
+      "pattern": "Sort by end",
+      "level": "Medium",
+      "star": false,
+      "topic": 13,
+      "url": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/"
+    },
+    {
+      "id": 143,
+      "name": "Partition Labels",
+      "pattern": "Last index",
+      "level": "Medium",
+      "star": false,
+      "topic": 13,
+      "url": "https://leetcode.com/problems/partition-labels/"
+    },
+    {
+      "id": 144,
+      "name": "Candy",
+      "pattern": "Two passes",
+      "level": "Hard",
+      "star": false,
+      "topic": 13,
+      "url": "https://leetcode.com/problems/candy/"
+    },
+    {
+      "id": 145,
+      "name": "Flood Fill",
+      "pattern": "DFS on grid",
+      "level": "Easy",
+      "star": false,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/flood-fill/"
+    },
+    {
+      "id": 146,
+      "name": "Number of Islands",
+      "pattern": "DFS / BFS grid",
+      "level": "Medium",
+      "star": true,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/number-of-islands/"
+    },
+    {
+      "id": 147,
+      "name": "Max Area of Island",
+      "pattern": "DFS grid",
+      "level": "Medium",
+      "star": false,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/max-area-of-island/"
+    },
+    {
+      "id": 148,
+      "name": "Rotting Oranges",
+      "pattern": "Multi-source BFS",
+      "level": "Medium",
+      "star": true,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/rotting-oranges/"
+    },
+    {
+      "id": 149,
+      "name": "01 Matrix",
+      "pattern": "Multi-source BFS",
+      "level": "Medium",
+      "star": false,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/01-matrix/"
+    },
+    {
+      "id": 150,
+      "name": "Surrounded Regions",
+      "pattern": "Boundary DFS",
+      "level": "Medium",
+      "star": false,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/surrounded-regions/"
+    },
+    {
+      "id": 151,
+      "name": "Clone Graph",
+      "pattern": "DFS + map",
+      "level": "Medium",
+      "star": true,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/clone-graph/"
+    },
+    {
+      "id": 152,
+      "name": "Is Graph Bipartite?",
+      "pattern": "2-colouring",
+      "level": "Medium",
+      "star": false,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/is-graph-bipartite/"
+    },
+    {
+      "id": 153,
+      "name": "Course Schedule",
+      "pattern": "Topo sort / cycle",
+      "level": "Medium",
+      "star": true,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/course-schedule/"
+    },
+    {
+      "id": 154,
+      "name": "Course Schedule II",
+      "pattern": "Kahn's algorithm",
+      "level": "Medium",
+      "star": true,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/course-schedule-ii/"
+    },
+    {
+      "id": 155,
+      "name": "Number of Provinces",
+      "pattern": "Union-find",
+      "level": "Medium",
+      "star": true,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/number-of-provinces/"
+    },
+    {
+      "id": 156,
+      "name": "Redundant Connection",
+      "pattern": "Union-find",
+      "level": "Medium",
+      "star": false,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/redundant-connection/"
+    },
+    {
+      "id": 157,
+      "name": "Word Ladder",
+      "pattern": "BFS",
+      "level": "Hard",
+      "star": true,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/word-ladder/"
+    },
+    {
+      "id": 158,
+      "name": "Network Delay Time",
+      "pattern": "Dijkstra",
+      "level": "Medium",
+      "star": true,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/network-delay-time/"
+    },
+    {
+      "id": 159,
+      "name": "Path With Minimum Effort",
+      "pattern": "Dijkstra on grid",
+      "level": "Medium",
+      "star": false,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/path-with-minimum-effort/"
+    },
+    {
+      "id": 160,
+      "name": "Cheapest Flights Within K Stops",
+      "pattern": "Bellman-Ford / BFS",
+      "level": "Medium",
+      "star": false,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/"
+    },
+    {
+      "id": 161,
+      "name": "Min Cost to Connect All Points",
+      "pattern": "MST (Prim / Kruskal)",
+      "level": "Medium",
+      "star": false,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/"
+    },
+    {
+      "id": 162,
+      "name": "Find Eventual Safe States",
+      "pattern": "Reverse topo sort",
+      "level": "Medium",
+      "star": false,
+      "topic": 14,
+      "url": "https://leetcode.com/problems/find-eventual-safe-states/"
+    },
+    {
+      "id": 163,
+      "name": "Climbing Stairs",
+      "pattern": "1D DP",
+      "level": "Easy",
+      "star": true,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/climbing-stairs/"
+    },
+    {
+      "id": 164,
+      "name": "House Robber",
+      "pattern": "1D DP",
+      "level": "Medium",
+      "star": true,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/house-robber/"
+    },
+    {
+      "id": 165,
+      "name": "House Robber II",
+      "pattern": "1D DP",
+      "level": "Medium",
+      "star": false,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/house-robber-ii/"
+    },
+    {
+      "id": 166,
+      "name": "Min Cost Climbing Stairs",
+      "pattern": "1D DP",
+      "level": "Easy",
+      "star": false,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/min-cost-climbing-stairs/"
+    },
+    {
+      "id": 167,
+      "name": "Unique Paths",
+      "pattern": "Grid DP",
+      "level": "Medium",
+      "star": true,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/unique-paths/"
+    },
+    {
+      "id": 168,
+      "name": "Minimum Path Sum",
+      "pattern": "Grid DP",
+      "level": "Medium",
+      "star": false,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/minimum-path-sum/"
+    },
+    {
+      "id": 169,
+      "name": "Triangle",
+      "pattern": "Grid DP",
+      "level": "Medium",
+      "star": false,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/triangle/"
+    },
+    {
+      "id": 170,
+      "name": "Partition Equal Subset Sum",
+      "pattern": "0/1 knapsack",
+      "level": "Medium",
+      "star": true,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/partition-equal-subset-sum/"
+    },
+    {
+      "id": 171,
+      "name": "Target Sum",
+      "pattern": "0/1 knapsack",
+      "level": "Medium",
+      "star": false,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/target-sum/"
+    },
+    {
+      "id": 172,
+      "name": "Coin Change",
+      "pattern": "Unbounded knapsack",
+      "level": "Medium",
+      "star": true,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/coin-change/"
+    },
+    {
+      "id": 173,
+      "name": "Coin Change II",
+      "pattern": "Unbounded knapsack",
+      "level": "Medium",
+      "star": false,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/coin-change-ii/"
+    },
+    {
+      "id": 174,
+      "name": "Longest Common Subsequence",
+      "pattern": "DP on strings",
+      "level": "Medium",
+      "star": true,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/longest-common-subsequence/"
+    },
+    {
+      "id": 175,
+      "name": "Edit Distance",
+      "pattern": "DP on strings",
+      "level": "Medium",
+      "star": true,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/edit-distance/"
+    },
+    {
+      "id": 176,
+      "name": "Longest Palindromic Subsequence",
+      "pattern": "DP on strings",
+      "level": "Medium",
+      "star": false,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/longest-palindromic-subsequence/"
+    },
+    {
+      "id": 177,
+      "name": "Longest Increasing Subsequence",
+      "pattern": "LIS",
+      "level": "Medium",
+      "star": true,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/longest-increasing-subsequence/"
+    },
+    {
+      "id": 178,
+      "name": "Word Break",
+      "pattern": "Partition DP",
+      "level": "Medium",
+      "star": true,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/word-break/"
+    },
+    {
+      "id": 179,
+      "name": "Best Time to Buy and Sell Stock with Cooldown",
+      "pattern": "State DP",
+      "level": "Medium",
+      "star": false,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/"
+    },
+    {
+      "id": 180,
+      "name": "Maximal Square",
+      "pattern": "Grid DP",
+      "level": "Medium",
+      "star": false,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/maximal-square/"
+    },
+    {
+      "id": 181,
+      "name": "Burst Balloons",
+      "pattern": "Interval DP",
+      "level": "Hard",
+      "star": false,
+      "topic": 15,
+      "url": "https://leetcode.com/problems/burst-balloons/"
+    },
+    {
+      "id": 182,
+      "name": "Implement Trie (Prefix Tree)",
+      "pattern": "Trie",
+      "level": "Medium",
+      "star": true,
+      "topic": 16,
+      "url": "https://leetcode.com/problems/implement-trie-prefix-tree/"
+    },
+    {
+      "id": 183,
+      "name": "Design Add and Search Words Data Structure",
+      "pattern": "Trie + DFS",
+      "level": "Medium",
+      "star": false,
+      "topic": 16,
+      "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/"
+    },
+    {
+      "id": 184,
+      "name": "Word Search II",
+      "pattern": "Trie + backtracking",
+      "level": "Hard",
+      "star": false,
+      "topic": 16,
+      "url": "https://leetcode.com/problems/word-search-ii/"
+    },
+    {
+      "id": 185,
+      "name": "Maximum XOR of Two Numbers in an Array",
+      "pattern": "Bitwise trie",
+      "level": "Medium",
+      "star": false,
+      "topic": 16,
+      "url": "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/"
+    },
+    {
+      "id": 186,
+      "name": "Single Number",
+      "pattern": "XOR",
+      "level": "Easy",
+      "star": true,
+      "topic": 16,
+      "url": "https://leetcode.com/problems/single-number/"
+    },
+    {
+      "id": 187,
+      "name": "Number of 1 Bits",
+      "pattern": "Bit count",
+      "level": "Easy",
+      "star": true,
+      "topic": 16,
+      "url": "https://leetcode.com/problems/number-of-1-bits/"
+    },
+    {
+      "id": 188,
+      "name": "Counting Bits",
+      "pattern": "Bit DP",
+      "level": "Easy",
+      "star": false,
+      "topic": 16,
+      "url": "https://leetcode.com/problems/counting-bits/"
+    },
+    {
+      "id": 189,
+      "name": "Power of Two",
+      "pattern": "n & (n-1)",
+      "level": "Easy",
+      "star": true,
+      "topic": 16,
+      "url": "https://leetcode.com/problems/power-of-two/"
+    },
+    {
+      "id": 190,
+      "name": "Missing Number",
+      "pattern": "XOR",
+      "level": "Easy",
+      "star": true,
+      "topic": 16,
+      "url": "https://leetcode.com/problems/missing-number/"
+    },
+    {
+      "id": 191,
+      "name": "Reverse Bits",
+      "pattern": "Shifts",
+      "level": "Easy",
+      "star": false,
+      "topic": 16,
+      "url": "https://leetcode.com/problems/reverse-bits/"
+    }
+  ]
+}
